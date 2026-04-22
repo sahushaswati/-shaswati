@@ -1,0 +1,4 @@
+[dotenv@17.3.1] injecting env (3) from backend\.env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Backend listening on http://localhost:8787
+Storage driver: postgres

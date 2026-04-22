@@ -1,0 +1,5 @@
+[dotenv@17.3.1] injecting env (6) from backend\.env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Backend listening on http://localhost:8787
+Storage driver: postgres
+Chat provider: huggingface

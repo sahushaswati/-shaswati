@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: my-performance-hub
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_SSL
+        value: "true"
+      - key: STORAGE_DRIVER
+        value: "postgres"
+      - key: CHAT_PROVIDER
+        value: "huggingface"
+      - key: HF_CHAT_MODEL
+        value: "openai/gpt-oss-120b:fastest"
+      - key: HF_TOKEN
+        sync: false
